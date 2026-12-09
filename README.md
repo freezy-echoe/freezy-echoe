@@ -1,5 +1,5 @@
 <h1 align="center">Ahoj, I am Bakhtiyor Karimov👋</h1>
-<h2>42 Prague: bkarimov</h2>
+<h2 align="center">42 Prague: bkarimov</h2>
 
 <p align="center">
   <a href="https://github.com/freezy-echoe">
